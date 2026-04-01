@@ -1,0 +1,10 @@
+# Dataset downloads
+Lung_CT_Dataset/
+
+# Trained Model Weights
+*.pth
+
+# Python Cache
+__pycache__/
+*.pyc
+.DS_Store
